@@ -1,0 +1,11 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dataset/
+Student_Attendance_Image/
+students.csv
+demo.gif
+test_aug.py
+augmentation_test.png
